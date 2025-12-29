@@ -33,7 +33,7 @@ function Home() {
   const navigate4 = useNavigate();
 
   const GoToGru = () => {
-    navigate4("/groups");
+    navigate4("/book");
   };
 
   const navigate5 = useNavigate();
@@ -216,7 +216,7 @@ function Home() {
 
         <button onClick={GoToRes} className="btn3"> RESTAURANT</button>
         <button onClick={GoToSta} className="btn3">BRACERY</button>
-        <button onClick={GoToGru} className="btn3">GROUPS</button>
+        <button onClick={GoToGru} className="btn3">BOOK</button>
       </div>
 
       <div className="fourteen">

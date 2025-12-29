@@ -136,6 +136,7 @@
     position: absolute;
     top: 0;
     right: 0;
+    
 }
 
 
@@ -498,10 +499,6 @@
   height: auto;
 }
 
-.order-btn {
-  margin-top: auto;  
-  margin-bottom: 8px;
-}
 
 .fourOne,
 .fourOne1,

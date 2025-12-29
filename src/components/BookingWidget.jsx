@@ -2,6 +2,7 @@ import { useState } from "react";
 import DatePicker from "react-datepicker";
 import "react-datepicker/dist/react-datepicker.css";
 import { useBooking } from "../context/BookingProvider.jsx";
+import "./BookingWidget.css";
 
 export default function BookingWidget() {
   const { bookSlot, isSlotAvailable } = useBooking();
