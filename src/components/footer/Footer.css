@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=BBH+Bartle&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Antonio:wght@100..700&family=Archivo:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Six+Caps&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=TikTok+Sans:opsz,wght@12..36,300..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+
+.footer {
+  background: #000;
+  color: #eaeaea;
+  padding: 120px 0 60px;
+  font-family: "Roboto", sans-serif;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.footer-top {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4rem;
+}
+
+.footer-col h4 {
+  font-family: "Six Caps", sans-serif;
+  font-size: 38px;
+  letter-spacing: 4px;
+  margin-bottom: 20px;
+  color: #fff;
+  position: relative;
+}
+
+.footer-col h4::after {
+  content: "";
+  width: 40px;
+  height: 1px;
+  background: #fff;
+  display: block;
+  margin-top: 10px;
+}
+
+.footer-col p {
+  font-size: 15px;
+  line-height: 1.8;
+  opacity: 0.85;
+}
+
+.hours {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px 20px;
+  font-size: 15px;
+}
+
+.footer-divider {
+  height: 1px;
+  background: rgba(255,255,255,0.3);
+  margin: 80px 0 40px;
+}
+
+.footer-bottom {
+  text-align: center;
+}
+
+.socials {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.socials span {
+  cursor: pointer;
+  opacity: 0.8;
+}
+
+.socials span:hover {
+  opacity: 1;
+}
+
+.piva {
+  font-size: 13px;
+  opacity: 0.6;
+}
+
+
+@media (max-width: 900px) {
+
+  .footer {
+    padding: 80px 0 40px;
+  }
+
+  .footer-top {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .footer-col {
+    text-align: left;
+  }
+
+  .hours {
+    grid-template-columns: 1fr 1fr;
+  }
+}

@@ -1,0 +1,376 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+
+
+.titleH {
+  background-color: #fff;
+  width: 100%;
+  height: 30vh;
+}
+
+.firstH {
+  background-color: rgb(0, 0, 0);
+  width: 100%;
+  /* height: 63vh; */
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+
+}
+
+.firstH3 {
+
+  margin-left: 3%;
+  display: flex;
+  /* flex-direction: column; */
+  background-color: rgb(0, 0, 0);
+  width: 100%;
+  height: auto;
+
+}
+
+.fistOnHo {
+  margin-top: 5rem;
+}
+
+
+
+.fistTwHo {
+  /* position: absolute;
+    top: 38%;
+    left: 50%; */
+  width: 45vw;
+  /* height: 133vh; */
+  background-color: rgb(247, 247, 247);
+  border-radius: 35px;
+}
+
+.fistTrHo {
+
+  width: 50vw;
+  /* height: 70vh; */
+  /* position: relative; */
+}
+
+.picHol {
+  padding-top: 5%;
+  width: 50%;
+  /* height: 20%; */
+  margin-left: 5%;
+}
+
+.forBook {
+  /* position: relative; */
+  width: 100%;
+  /* height: 50%; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* flex-direction: column; */
+
+
+}
+
+
+
+.inputHol {
+  width: 35vw;
+  height: 5vh;
+  border-radius: 6px;
+  border-color: coral;
+
+}
+
+.inputMesHol {
+  width: 35vw;
+  height: 12vh;
+  border-radius: 6px;
+  border-color: coral;
+}
+
+.inputMesHol:hover {
+  box-shadow: 0 0 15px red;
+}
+
+.inputHol:hover {
+  box-shadow: 0 0 15px red;
+}
+
+.inputMesHol:focus {
+  box-shadow: 0 0 15px rgb(63, 0, 145);
+}
+
+.inputHol:focus {
+  box-shadow: 0 0 15px rgb(63, 0, 145);
+}
+
+.divbtnHol {
+  position: relative;
+  width: 100%;
+  /* height: 20vh; */
+}
+
+
+.btnHol {
+  width: 23vw;
+  /* height: 8vh; */
+  position: absolute;
+  top: 46%;
+  left: 6%;
+  cursor: pointer;
+}
+
+.secondtH {
+
+  background-color: rgb(0, 196, 245);
+  width: 100%;
+  cursor: pointer;
+  /* height: 400vh; */
+
+}
+
+.bordNW {
+  margin-top: 20px;
+  width: 6vw;
+  /* height: 5px; */
+  border: 3px solid #ffffff;
+  border-bottom: none;
+  border-left: none;
+  border-right: none;
+}
+
+.forNew {
+  width: 32vw;
+  height: auto;
+  margin-bottom: 18px;
+  border: 2px solid black;
+}
+
+.forNew2 {
+  width: 32vw;
+  height: auto;
+  margin-bottom: 35px;
+  border: 2px solid black;
+}
+
+.forNew3 {
+  width: 32vw;
+  height: auto;
+  margin-bottom: 10px;
+  border: 2px solid black;
+}
+
+.forNew5 {
+  width: 32vw;
+  height: auto;
+  margin-bottom: 10px;
+  border: 2px solid black;
+}
+
+.forNew4 {
+  width: 32vw;
+  height: auto;
+  margin-bottom: 10px;
+  border: 2px solid black;
+}
+
+.forallDiv {
+  background-color: rgb(0, 0, 0);
+  display: flex;
+  flex-wrap: wrap;
+
+}
+
+.divforInpHoll2 {
+  width: 45vw;
+  /* height: 110vh; */
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50px;
+  flex-wrap: wrap;
+  margin-left: 32%;
+
+
+
+}
+
+
+
+.forallDiv2 {
+  margin-left: 3%;
+  display: flex;
+  flex-direction: column;
+  /* gap: 20%; */
+}
+
+.btnHol2 {
+  width: 19vw;
+  border-radius: 6px;
+  margin-top: 12%;
+  margin-left: 23%;
+  margin-bottom: 2rem;
+
+
+}
+
+.imHOL {
+  width: 45vw;
+  /* height: 85vh; */
+  margin-top: 13%;
+  margin-bottom: 6%;
+  margin-left: 32%;
+  border-radius: 10px;
+}
+
+
+
+.divforInpHoll3 {
+  width: 85vw;
+  height: 90vh;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50px;
+  flex-wrap: wrap;
+  margin-left: 5%;
+  z-index: 50;
+
+}
+
+.firstH3 {
+  margin-left: 3%;
+  display: flex;
+  flex-wrap: wrap;
+
+
+
+}
+
+.imHOL2 {
+  width: 30vw;
+  max-height: 90%;
+  margin-top: 3%;
+  margin-left: 32%;
+  margin-bottom: 2rem;
+  border-radius: 10px;
+}
+
+.inputHol3 {
+  width: 35vw;
+  height: 5vh;
+  border-radius: 6px;
+  border-color: coral;
+
+}
+
+.inputMesHol3 {
+  width: 35vw;
+  height: 12vh;
+  border-radius: 6px;
+  border-color: coral;
+}
+
+.inputMesHol3:hover {
+  box-shadow: 0 0 15px red;
+}
+
+.inputHol3:hover {
+  box-shadow: 0 0 15px red;
+}
+
+.inputMesHol3:focus {
+  box-shadow: 0 0 15px rgb(63, 0, 145);
+}
+
+.inputHol3:focus {
+  box-shadow: 0 0 15px rgb(63, 0, 145);
+}
+
+.divforbook {
+  background-color: black;
+  width: 100%;
+  height: auto;
+  /* margin-top: 5%; */
+}
+
+.btnHol3 {
+  width: 19vw;
+  border-radius: 6px;
+  margin-top: 12%;
+  margin-left: 23%;
+
+
+}
+
+
+
+@media (max-width: 900px) {
+
+
+  .firstH,
+  .firstH3,
+  .forallDiv {
+    flex-direction: column;
+    align-items: center;
+  }
+
+
+  .fistOnHo {
+    margin-top: 2rem;
+    text-align: center;
+    padding: 0 1rem;
+  }
+
+  .fiHoli,
+  .fiHolid {
+    font-size: 56px;
+    text-align: center;
+  }
+
+
+  .imHOL,
+  .imHOL2 {
+    width: 90%;
+    max-width: 420px;
+    margin: 2rem auto;
+    display: block;
+  }
+
+  .divforInpHoll2,
+  .divforInpHoll3 {
+    width: 95%;
+    margin: 2rem auto;
+    padding: 2rem 1rem;
+  }
+
+  .inputHol,
+  .inputMesHol,
+  .inputHol3,
+  .inputMesHol3 {
+    width: 100%;
+  }
+
+  .btnHol2,
+  .btnHol3 {
+    width: 100%;
+    margin: 2rem 0 0;
+  }
+
+
+  .forNew,
+  .forNew2,
+  .forNew3,
+  .forNew4,
+  .forNew5 {
+    width: 100%;
+  }
+}

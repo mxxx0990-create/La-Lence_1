@@ -1,0 +1,296 @@
+html,
+body {
+    margin: 0;
+}
+
+
+
+.first-sektion-Priv {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.Pic-Private {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 30%;
+    filter: brightness(70%);
+    z-index: 1;
+
+}
+
+.second-sektion-Priv {
+    width: 100vw;
+    /* height: 65vh; */
+    background-color: #000000;
+    
+}
+
+
+.seven10 {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+    
+    width: 100%;
+    padding: 2rem;
+    gap: 1.5rem;
+    
+    background-color: #000;
+
+}
+
+.seven10 img{
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 2 / 4;
+    /* object-fit: cover;     */
+}
+
+@media (max-width: 1024px) {
+    .seven10 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+ 
+}
+
+@media (max-width: 576px) {
+    .seven10 {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+
+.tree-sektion-Priv {
+    position: relative;
+    width: 100vw;
+    height: 150vh;
+    background-color: #000;
+
+
+}
+
+.Tree-Pic-Private {
+    background-image: url("./Private/P_8.jpg");
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition: background-image 1s ease-in-out;
+    filter: brightness(70%);
+    z-index: 1;
+    /* margin-bottom: 2%; */
+}
+
+@media (max-width: 900px) {
+
+  .tree-sektion-Priv {
+    height: auto;      
+    min-height: auto;
+  }
+
+  .Tree-Pic-Private {
+    position: relative;
+    width: 100%;
+    height: 50vh;     
+  }
+}
+
+
+.Four-sektion-Priv {
+    background-color: #000;
+    width: 100vw;
+    height: 40vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btnPrivate {
+    background-color: #000;
+    color: #fff;
+    width: 20vw;
+    /* height: 6vh; */
+    border-color: #c20707;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    cursor: pointer;
+
+}
+
+.btnPrivate:hover {
+    background-color: red;
+}
+
+
+.divforInpPriv {
+    width: 85vw;
+    height: 60vh;
+    background-color: #000000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50px;
+    flex-wrap: wrap;
+    margin-left: 5%;
+}
+
+.Priv5 {
+    display: flex;
+    gap: 5%;
+}
+
+.inputPriv {
+    width: 33vw;
+    height: 5vh;
+    /* background-color: aqua; */
+
+}
+
+.inputMesPriv {
+    width: 35vw;
+    height: 18vh;
+
+}
+
+.inputMesPriv:hover {
+    box-shadow: 0 0 15px red;
+}
+
+.inputPriv:hover {
+    box-shadow: 0 0 15px red;
+
+}
+
+.inputMesPriv:focus {
+    box-shadow: 0 0 15px rgb(63, 0, 145);
+}
+
+.inputPriv:focus {
+    box-shadow: 0 0 150px rgb(207, 3, 139);
+}
+
+.btnPriv22 {
+    width: 23vw;
+    height: 7vh;
+    margin-top: 10%;
+    margin-left: 20%;
+}
+
+.btnPriv22:hover{
+    background-color: #fc0404;
+    box-shadow: 0 0 50000px red;
+}
+
+.foralldivPriv{
+    border: 2px solid #fff;
+    border-top: none;
+    border-right: none;
+    padding-left: 10px;
+}
+
+.foralldivPriv2{
+    border: 2px solid #fff;
+    border-bottom: none;
+    border-left: none;
+    padding-right: 10px;
+}
+
+.sevenRRPriv{
+     background-color: rgb(0, 0, 0);
+    width: 100vw;
+    height: 120vh;
+    position: relative;
+}
+
+.imgRRRPriv{
+    position: absolute;
+    top: 6%;
+    left: 20%;
+    border: 10px solid #ffffff;
+}
+
+.imgRRimgRRPriv{
+    position: absolute;
+    top: 10%;
+    left: 50%;
+    border: 10px solid #ffffff;
+    z-index: 2;
+    height: 50vh;
+}
+
+.imgRPriv{
+    position: absolute;
+    top: 54%;
+    left: 54%;
+    border: 10px solid #ffffff;
+    z-index: 3;
+    width:  28vw;
+}
+
+.pRPriv{
+    position: absolute;
+    top: 6%;
+    left: 56%;
+    color: #fff;
+}
+
+
+@media (max-width: 820px) {
+    .sevenRRPriv {
+        display: grid;
+    grid-template-columns: 1fr;
+    justify-items: center;
+    }
+
+   .imgRRRPriv,
+   .imgRRimgRRPriv,
+   .imgRPriv{
+     
+       position: static;
+    width: 100%;
+    max-width: 420px;     
+    max-height: 520px;    
+    object-fit: cover;
+    aspect-ratio: 3 / 4;
+    margin: 0 auto;
+    }
+
+    .pRPriv {
+        position: static;
+        margin-top: 1rem;
+        color: #fff;
+        font-size: 1.5rem;
+    }
+
+}
+
+.fourteenTwo2{
+    border: none;
+     width: 15%;
+    height: 8vh;
+    z-index: 20;
+    color: #fff;
+    position: absolute;
+    top: 45%;
+    left: 24%;
+    background-color: rgba(200, 208,205, 0.0);
+    border-radius: 10px;
+}
+
+.fourteenTwo2:hover{
+    box-shadow: 0 0 15px red;
+
+}
+.fourteenTwo:hover{
+    box-shadow: 0 0 15px red;
+
+}

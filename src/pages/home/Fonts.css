@@ -1,0 +1,208 @@
+@import url('https://fonts.googleapis.com/css2?family=BBH+Bartle&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Antonio:wght@100..700&family=Archivo:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Six+Caps&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=TikTok+Sans:opsz,wght@12..36,300..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+
+.bbh-bartle-regular {
+  font-family: "BBH Bartle", sans-serif;
+  font-weight: 400;
+  font-size: clamp(30px, 5vw, 40px);
+  font-style: normal;
+  z-index: 3;
+  color: rgb(220, 226, 230);
+  position: absolute;
+  top: 50%;
+  width: 100vw;
+  height: 100vh;
+  /* padding-left: 15px; */
+ 
+}
+
+
+
+.LANCES {
+  font-family: "BBH Bartle", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  font-size: clamp(40px, 4vw, 90px);
+  z-index: 3;
+
+}
+
+.antonio{
+  font-family: "Antonio", sans-serif;
+ 
+}
+
+
+
+.six-caps-regular {
+  font-family: "Six Caps", sans-serif;
+  font-weight: 100;
+  font-size: clamp(32px, 12vw, 70px);
+  letter-spacing: 6px;
+
+}
+
+ 
+
+
+.pp-Home{
+  font-family: "Roboto", sans-serif;
+  font-size: clamp(19px, 2vw, 20px);
+  color: rgb(88, 87, 87);
+  margin-left: 3rem;
+}
+
+
+
+.ppp-Home{
+    font-family: "Antonio", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-size: clamp(20px, 3vw, 40px);
+
+}
+
+.btn{
+  font-family: "Antonio", sans-serif;
+  font-weight: 800;
+  font-size: clamp(13px, 2vw, 25px);
+   margin-top: 1rem;
+  padding-bottom: 1rem;
+  cursor: pointer;
+ }
+
+
+
+.food {
+  font-family: "Six Caps", sans-serif;
+  font-weight: 100;
+  font-size: clamp(45px, 8vw, 65px);
+  letter-spacing: 6px;
+  margin-bottom: 1rem;
+}
+
+.Modern {
+  font-family: "Roboto", sans-serif;
+  font-size: clamp(15px, 2vw, 20px);
+  color: rgb(88, 87, 87);
+  line-height: 1.6;
+}
+
+
+.private{
+  font-family: "Six Caps", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+  font-size: 50px;
+  padding-left: 40%;
+  padding-bottom: 15px;
+  padding-top: 8%;
+  letter-spacing: 6px; 
+}
+
+.longText{
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-size: 18px;
+  padding-left: 15%;   
+   color: #fff;
+   white-space: pre-line;
+   line-height: 1.8;
+   margin: 20px 0;
+}
+
+.btn2{
+  font-family: "Roboto", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  font-size: 20px;
+  letter-spacing: 1px; 
+
+}
+
+.tradition{
+  font-family: "Six Caps", sans-serif;
+  font-weight: 540;
+  font-size: clamp(32px, 12vw, 70px);
+  text-align: center;
+  letter-spacing: 10px; 
+  
+  
+ 
+}
+
+.sekLonTex{
+  font-family: "Roboto", sans-serif;
+ font-size: clamp(16px, 4vw, 20px);
+ text-align: center;
+ color: rgb(88, 87, 87);
+ line-height: 1.6;
+  
+}
+
+.btn3{
+  font-family: "Roboto", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  font-size: 20px;
+  letter-spacing: 1px; 
+  padding: 10px;
+}
+
+.fourteenTwo{
+   font-family: "Roboto", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  font-size: clamp(14px, 4vw, 25px);
+  letter-spacing: 1px; 
+  padding: 10px;
+}
+
+.eight{
+  font-family: "Antonio", sans-serif;
+  font-weight: 800;
+  font-size: 40px;
+  margin-top: 15px;
+  
+}
+
+
+
+
+.sixTwo {
+  font-family: "Six Caps", sans-serif;
+  font-weight: 300;
+  font-size: clamp(32px, 12vw, 60px); 
+  text-align: center;
+  padding-bottom: 1rem;
+  letter-spacing: 1vw; 
+  color: #fff;
+}
+
+.pppRR {
+  font-family: "Roboto", sans-serif;
+  font-size: clamp(16px, 4vw, 20px); 
+  text-align: center;
+  line-height: 1.6;
+  color: rgb(209, 202, 201);
+  
+}
+
+.bookAtable{
+   font-family: "Six Caps", sans-serif;
+  font-weight: 300;
+  font-size: 60px; 
+  text-align: center;
+  /* padding-bottom: 1rem; */
+  letter-spacing: 8px; 
+  color: #fff;
+}
+
+

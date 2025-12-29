@@ -1,0 +1,184 @@
+@import url('https://fonts.googleapis.com/css2?family=BBH+Bartle&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Antonio:wght@100..700&family=Archivo:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Six+Caps&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=TikTok+Sans:opsz,wght@12..36,300..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+.section-title{
+  font-family: "Six Caps", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 90px;
+  padding-left: 15%;
+  padding-bottom: 50px;
+  letter-spacing: 6px;
+  padding-top: 5%;
+  color: rgb(255, 255, 255);
+}
+.SteacLove{
+    font-family: "Six Caps", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+  font-size: 60px;
+  padding-left: 15%;
+  padding-bottom: 50px;
+  letter-spacing: 6px;
+  padding-top: 5%;
+
+}
+
+.pforSteac{
+     font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-size: 19px;
+  color: rgb(88, 87, 87);
+  padding-left: 21%;
+  padding-bottom: 16px;
+}
+
+.pforSteac1{
+     font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-size: 19px;
+  color: rgb(88, 87, 87);
+  padding-left: 21%;
+  margin-bottom: 35px;
+}
+
+.btnSteac{
+  font-family: "Antonio", sans-serif;
+  font-weight: 800;
+  font-size: 25px;
+  margin-top: 15px;
+}
+
+.pfor-section-tree{
+ font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-size: 18px;
+  text-align: center;
+  padding-bottom: 50px;  
+  color:  rgb(209, 202, 201);   
+}
+
+.pfor-section-tree2{
+ font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-size: 18px;
+  text-align: center;
+  padding-bottom: 20px;  
+  color:  rgb(209, 202, 201);   
+}
+
+.h4for-section-tree{
+     font-family: "Six Caps", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  font-size: 60px;
+  text-align: center;
+  padding-top: 12%;
+  padding-bottom: 20px;
+  letter-spacing: 11px;
+  color: #fff;   
+}
+
+.steaks-section{
+    background: #000;
+    padding: 120px 0;
+    color: #fff;
+}
+
+.steaks-wrapper{
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 80px;
+    text-align: center;
+    padding: 0 1rem;
+}
+
+
+.steak-card img{
+    max-width: 290px;
+    height: auto;
+    margin-bottom: 40px;
+}
+
+
+.steak-text{
+     font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+    font-size: 20px;
+    line-height: 1.8;
+    letter-spacing: 0.5px;
+    font-weight: 300;
+    color: #eaeaea;
+}
+
+
+.steak-text strong{
+    display: block;
+    font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+    margin-bottom: 12px;
+    font-size: 27px;
+    letter-spacing: 1.5px;
+    font-weight: 600;
+    color: #ffffff;
+} 
+
+
+
+@media (max-width: 768px) {
+
+  .steaks-section{
+    padding: 80px 0;
+  }
+
+  .steak-text{
+    font-size: 18px;
+  }
+
+  .steak-text strong{
+    font-size: 24px;
+  }
+
+  .steak-card img{
+    max-width: 240px;
+    margin-bottom: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .steaks-section{
+    padding: 60px 0;
+  }
+
+  .steak-text{
+    font-size: 17px;
+    line-height: 1.6;
+  }
+}
+
+
+
+
+.pR5{
+    font-family: "Six Caps", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  font-size: 80px;
+  letter-spacing: 11px;
+  color: #fff;   
+
+}

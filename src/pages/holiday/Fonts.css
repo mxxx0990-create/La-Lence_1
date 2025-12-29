@@ -1,0 +1,202 @@
+@import url('https://fonts.googleapis.com/css2?family=BBH+Bartle&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Antonio:wght@100..700&family=Archivo:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Six+Caps&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=TikTok+Sans:opsz,wght@12..36,300..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+.pppHol{
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-size: clamp(20px, 2vw, 23px);
+    padding-bottom: 20px;  
+  color:  rgb(209, 202, 201);
+}
+
+.fiHoli{font-family: "Six Caps", sans-serif;
+  font-weight: 800;
+  font-style: normal;
+  font-size: 80px;
+   color: #fff;
+}
+
+.NW{
+  font-family: "Six Caps", sans-serif;
+  font-weight: 800;
+  font-style: normal;
+  font-size: 95px;
+   color: #fff;
+}
+.sleshHol{
+    font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-size: 23px;
+   padding-bottom: 20px;  
+  color:  rgb(209, 202, 201);
+}
+
+.bookHol3{
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-size: 50px;
+   /* padding-bottom: 20px;   */
+  color:  black;
+
+}
+
+.NforInp{
+   font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-size: clamp(25px, 2vw, 35px);
+   padding-top: 20px;  
+   padding-bottom: 8px; 
+  color:  rgb(82, 81, 81);
+}
+
+.btnHol{
+    font-family: "Roboto", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 30px;
+  letter-spacing: 1px; 
+  background-color: black;
+  color: #fff;
+}
+
+.fiHoli{
+  font-family: "Six Caps", sans-serif;
+  font-weight: 800;
+  font-style: normal;
+  font-size: 95px;
+   color: #fff;
+}
+
+.forNew{
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-size: 23px;
+    padding-bottom: 20px;  
+  color:  rgb(209, 202, 201);
+
+}
+
+.forNew2{
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-size: 23px;
+    padding-bottom: 20px;  
+  color:  rgb(209, 202, 201);
+  
+}
+
+.forNew3{
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-size: 23px;
+    padding-bottom: 20px;  
+  color:  rgb(209, 202, 201);
+  
+}
+.forNew4{
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-size: 23px;
+    padding-bottom: 20px;  
+  color:  rgb(209, 202, 201);
+  
+}
+.forNew5{
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-size: 23px;
+    padding-bottom: 20px;  
+  color:  rgb(209, 202, 201);
+  
+}
+
+.fiHolid{
+  font-family: "Six Caps", sans-serif;
+  font-weight: 800;
+  font-style: normal;
+  font-size: 80px;
+   color: #ffffff;
+   padding-top: 15%;
+
+}
+
+.bookHol2{
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-size: 50px;
+   padding-bottom: 20px;  
+  color:  black;
+  text-align: center;
+  margin-top: 12%;
+ 
+
+}
+
+.btnHol2{
+    font-family: "Roboto", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 30px;
+  letter-spacing: 1px; 
+  background-color: black;
+  color: #ffffff;
+
+
+}
+
+.NforInp3{
+   font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-size: clamp(25px, 2vw, 35px);
+   padding-top: 20px;  
+   padding-bottom: 8px; 
+  color:  rgb(82, 81, 81);
+}
+
+.btnHol3{
+    font-family: "Roboto", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 30px;
+  letter-spacing: 1px; 
+  background-color: black;
+  color: #fff;
+
+
+}
+
+.btnHol3:hover{
+  box-shadow: 0 0 20px red;
+  background-color: rgb(16, 112, 190);
+}
+
+.btnHol2:hover{
+  box-shadow: 0 0 20px red;
+  background-color: rgb(16, 112, 190);
+}
+
+.bookHol3{
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-size: 50px;
+   padding-bottom: 20px;  
+  color:  black;
+  text-align: center;
+ 
+}
